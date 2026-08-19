@@ -15,3 +15,18 @@
 # 著作権について
 - 本作品は私のRubyプログラミング学習のために制作しており、商用利用が認められていないコンテンツを含んでいます
 　ですので、本作品を商用利用で無断で転載/使用することは禁止します
+ENGLISH TRANSLATION 
+# A Touhou-style bullet hell shooter (STG)
+
+Most shooters end your run the moment you keep taking hits. Skilled players can keep going for ages, but beginners tend to get wiped out immediately, so they never get enough time to actually build skill. The "just die until you git gud" mindset is a wall for newcomers. This game is my attempt at an STG you can play through to the end, hoping it gives beginners a reason to get into the genre.
+
+## How to Play
+- Dodge as many enemy bullets as you can and take down the final boss.
+- The fewer hits you take, the better you are.
+- After downloading the folder, run `ruby game.rb` in your console to start the game.
+
+## Version
+1st 2020/09/22
+
+## Copyright
+I made this while learning Ruby, and it includes content that is not licensed for commercial use. Unauthorized commercial reposting/use is prohibited.
